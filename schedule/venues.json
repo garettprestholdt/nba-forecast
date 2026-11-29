@@ -1974,5 +1974,69 @@
   "home_team_id": "23",
   "neutral": false,
   "state": "CA"
+ },
+ "401910068": {
+  "arena": "Rocket Arena",
+  "city": "Cleveland",
+  "country": "",
+  "home_team_id": "5",
+  "neutral": false,
+  "state": "OH"
+ },
+ "401910069": {
+  "arena": "Xfinity Mobile Arena",
+  "city": "Philadelphia",
+  "country": "",
+  "home_team_id": "20",
+  "neutral": false,
+  "state": "PA"
+ },
+ "401910070": {
+  "arena": "Kaseya Center",
+  "city": "Miami",
+  "country": "",
+  "home_team_id": "14",
+  "neutral": false,
+  "state": "FL"
+ },
+ "401910071": {
+  "arena": "United Center",
+  "city": "Chicago",
+  "country": "",
+  "home_team_id": "4",
+  "neutral": false,
+  "state": "IL"
+ },
+ "401910072": {
+  "arena": "Toyota Center (Houston)",
+  "city": "Houston",
+  "country": "",
+  "home_team_id": "10",
+  "neutral": false,
+  "state": "TX"
+ },
+ "401910073": {
+  "arena": "Mortgage Matchup Center",
+  "city": "Phoenix",
+  "country": "",
+  "home_team_id": "21",
+  "neutral": false,
+  "state": "AZ"
+ },
+ "401910074": {
+  "arena": "Moda Center",
+  "city": "Portland",
+  "country": "",
+  "home_team_id": "22",
+  "neutral": false,
+  "state": "OR"
+ },
+ "401910075": {
+  "arena": "Chase Center",
+  "city": "San Francisco",
+  "country": "",
+  "home_team_id": "9",
+  "neutral": false,
+  "state": "CA"
  }
 }

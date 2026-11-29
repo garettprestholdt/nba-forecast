@@ -1,0 +1,156 @@
+{
+  "recap_date": "2026-11-29",
+  "recap_date_label": "Sunday, November 29",
+  "last_night_date": "2026-11-28",
+  "last_night": [
+    {
+      "matchup": "Brooklyn Nets at Charlotte Hornets",
+      "final_score": "Brooklyn Nets 118, Charlotte Hornets 116",
+      "winner": "Brooklyn Nets",
+      "loser": "Charlotte Hornets",
+      "margin": 2,
+      "elo_pick": "Charlotte Hornets",
+      "elo_chance_for_winner": "29%",
+      "elo_correct": false,
+      "upset_by_elo": true,
+      "market_chance_for_winner": "30%",
+      "market_correct": false,
+      "elo_minus_market_for_winner_points": "-1",
+      "elo_rating_change": {
+        "Charlotte Hornets": "-8",
+        "Brooklyn Nets": "+8"
+      }
+    },
+    {
+      "matchup": "Indiana Pacers at Chicago Bulls",
+      "final_score": "Indiana Pacers 107, Chicago Bulls 108",
+      "winner": "Chicago Bulls",
+      "loser": "Indiana Pacers",
+      "margin": 1,
+      "elo_pick": "Chicago Bulls",
+      "elo_chance_for_winner": "62%",
+      "elo_correct": true,
+      "upset_by_elo": false,
+      "market_chance_for_winner": "48%",
+      "market_correct": false,
+      "elo_minus_market_for_winner_points": "+14",
+      "elo_rating_change": {
+        "Chicago Bulls": "+3",
+        "Indiana Pacers": "-3"
+      }
+    },
+    {
+      "matchup": "Oklahoma City Thunder at Milwaukee Bucks",
+      "final_score": "Oklahoma City Thunder 111, Milwaukee Bucks 119",
+      "winner": "Milwaukee Bucks",
+      "loser": "Oklahoma City Thunder",
+      "margin": 8,
+      "elo_pick": "Oklahoma City Thunder",
+      "elo_chance_for_winner": "20%",
+      "elo_correct": false,
+      "upset_by_elo": true,
+      "market_chance_for_winner": "17%",
+      "market_correct": false,
+      "elo_minus_market_for_winner_points": "+3",
+      "elo_rating_change": {
+        "Milwaukee Bucks": "+18",
+        "Oklahoma City Thunder": "-18"
+      }
+    },
+    {
+      "matchup": "Philadelphia 76ers at Houston Rockets",
+      "final_score": "Philadelphia 76ers 93, Houston Rockets 131",
+      "winner": "Houston Rockets",
+      "loser": "Philadelphia 76ers",
+      "margin": 38,
+      "elo_pick": "Houston Rockets",
+      "elo_chance_for_winner": "60%",
+      "elo_correct": true,
+      "upset_by_elo": false,
+      "market_chance_for_winner": "83%",
+      "market_correct": true,
+      "elo_minus_market_for_winner_points": "-23",
+      "elo_rating_change": {
+        "Houston Rockets": "+19",
+        "Philadelphia 76ers": "-19"
+      }
+    }
+  ],
+  "last_night_summary": {
+    "games": 4,
+    "elo_correct": 2,
+    "games_with_market": 4,
+    "market_correct": 1,
+    "upsets_by_elo": 2
+  },
+  "tonight": [
+    {
+      "matchup": "Orlando Magic at Detroit Pistons",
+      "tip_off": "6:00 PM ET",
+      "elo_pick": "Detroit Pistons",
+      "elo_chance_for_pick": "72%",
+      "market_chance_for_elo_pick": "60%",
+      "elo_minus_market_points": "+12"
+    },
+    {
+      "matchup": "Atlanta Hawks at New York Knicks",
+      "tip_off": "6:00 PM ET",
+      "elo_pick": "New York Knicks",
+      "elo_chance_for_pick": "70%",
+      "market_chance_for_elo_pick": "66%",
+      "elo_minus_market_points": "+5"
+    },
+    {
+      "matchup": "Denver Nuggets at Toronto Raptors",
+      "tip_off": "6:00 PM ET",
+      "elo_pick": "Denver Nuggets",
+      "elo_chance_for_pick": "56%",
+      "market_chance_for_elo_pick": "56%",
+      "elo_minus_market_points": "-0"
+    },
+    {
+      "matchup": "New Orleans Pelicans at Portland Trail Blazers",
+      "tip_off": "6:00 PM ET",
+      "elo_pick": "Portland Trail Blazers",
+      "elo_chance_for_pick": "82%",
+      "market_chance_for_elo_pick": "82%",
+      "elo_minus_market_points": "+0"
+    },
+    {
+      "matchup": "LA Clippers at Golden State Warriors",
+      "tip_off": "8:30 PM ET",
+      "elo_pick": "Golden State Warriors",
+      "elo_chance_for_pick": "62%",
+      "market_chance_for_elo_pick": "58%",
+      "elo_minus_market_points": "+4"
+    },
+    {
+      "matchup": "Minnesota Timberwolves at Sacramento Kings",
+      "tip_off": "9:00 PM ET",
+      "elo_pick": "Minnesota Timberwolves",
+      "elo_chance_for_pick": "83%",
+      "market_chance_for_elo_pick": "76%",
+      "elo_minus_market_points": "+6"
+    }
+  ],
+  "tonight_summary": {
+    "games": 6
+  },
+  "tonight_highlights": {
+    "closest_game": "Denver Nuggets at Toronto Raptors",
+    "biggest_elo_market_disagreement": "Orlando Magic at Detroit Pistons"
+  },
+  "season_to_date": {
+    "games_scored": 212,
+    "elo_log_loss": "0.604",
+    "elo_pick_accuracy": "70%",
+    "coin_flip_log_loss": "0.693",
+    "games_with_market": 212,
+    "elo_log_loss_on_market_games": "0.604",
+    "market_log_loss_on_market_games": "0.572"
+  },
+  "home_court": {
+    "elo_points": "32",
+    "home_chance_between_equal_teams": "55%"
+  }
+}

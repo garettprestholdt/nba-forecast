@@ -1,13 +1,13 @@
 {
   "season": "2026-27",
   "model": "elo-adaptive-v1",
-  "updated_at": "2026-11-28T22:26:51+00:00",
-  "games_predicted": 212,
-  "games_scored": 208,
+  "updated_at": "2026-11-29T22:37:27+00:00",
+  "games_predicted": 218,
+  "games_scored": 212,
   "elo": {
-    "log_loss": 0.59682,
-    "brier": 0.20609,
-    "accuracy": 0.70192
+    "log_loss": 0.60371,
+    "brier": 0.20906,
+    "accuracy": 0.69811
   },
   "coin_flip": {
     "log_loss": 0.69315,
@@ -15,16 +15,16 @@
     "accuracy": 0.5
   },
   "head_to_head_with_market": {
-    "games": 208,
+    "games": 212,
     "elo": {
-      "log_loss": 0.59682,
-      "brier": 0.20609,
-      "accuracy": 0.70192
+      "log_loss": 0.60371,
+      "brier": 0.20906,
+      "accuracy": 0.69811
     },
     "market": {
-      "log_loss": 0.56385,
-      "brier": 0.19102,
-      "accuracy": 0.71154
+      "log_loss": 0.57169,
+      "brier": 0.19442,
+      "accuracy": 0.70283
     }
   }
 }
