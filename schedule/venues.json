@@ -2038,5 +2038,117 @@
   "home_team_id": "9",
   "neutral": false,
   "state": "CA"
+ },
+ "401910076": {
+  "arena": "Little Caesars Arena",
+  "city": "Detroit",
+  "country": "",
+  "home_team_id": "8",
+  "neutral": false,
+  "state": "MI"
+ },
+ "401910077": {
+  "arena": "Xfinity Mobile Arena",
+  "city": "Philadelphia",
+  "country": "",
+  "home_team_id": "20",
+  "neutral": false,
+  "state": "PA"
+ },
+ "401910078": {
+  "arena": "TD Garden",
+  "city": "Boston",
+  "country": "",
+  "home_team_id": "2",
+  "neutral": false,
+  "state": "MA"
+ },
+ "401910079": {
+  "arena": "American Airlines Center",
+  "city": "Dallas",
+  "country": "",
+  "home_team_id": "6",
+  "neutral": false,
+  "state": "TX"
+ },
+ "401910080": {
+  "arena": "Fiserv Forum",
+  "city": "Milwaukee",
+  "country": "",
+  "home_team_id": "15",
+  "neutral": false,
+  "state": "WI"
+ },
+ "401910081": {
+  "arena": "Smoothie King Center",
+  "city": "New Orleans",
+  "country": "",
+  "home_team_id": "3",
+  "neutral": false,
+  "state": "LA"
+ },
+ "401910082": {
+  "arena": "Paycom Center",
+  "city": "Oklahoma City",
+  "country": "",
+  "home_team_id": "25",
+  "neutral": false,
+  "state": "OK"
+ },
+ "401910083": {
+  "arena": "Mortgage Matchup Center",
+  "city": "Phoenix",
+  "country": "",
+  "home_team_id": "21",
+  "neutral": false,
+  "state": "AZ"
+ },
+ "401910084": {
+  "arena": "Intuit Dome",
+  "city": "Inglewood",
+  "country": "",
+  "home_team_id": "12",
+  "neutral": false,
+  "state": "CA"
+ },
+ "401910085": {
+  "arena": "State Farm Arena",
+  "city": "Atlanta",
+  "country": "",
+  "home_team_id": "1",
+  "neutral": false,
+  "state": "GA"
+ },
+ "401910086": {
+  "arena": "Kaseya Center",
+  "city": "Miami",
+  "country": "",
+  "home_team_id": "14",
+  "neutral": false,
+  "state": "FL"
+ },
+ "401910087": {
+  "arena": "United Center",
+  "city": "Chicago",
+  "country": "",
+  "home_team_id": "4",
+  "neutral": false,
+  "state": "IL"
+ },
+ "401910088": {
+  "arena": "Frost Bank Center",
+  "city": "San Antonio",
+  "country": "",
+  "home_team_id": "24",
+  "neutral": false,
+  "state": "TX"
+ },
+ "401910089": {
+  "arena": "Moda Center",
+  "city": "Portland",
+  "country": "",
+  "home_team_id": "22",
+  "neutral": false,
+  "state": "OR"
  }
 }

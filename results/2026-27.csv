@@ -285,3 +285,20 @@ game_id,season,season_type,game_date,tipoff_utc,home_team_id,away_team_id,home_t
 401910048,2026-27,regular_season,2026-11-28,2026-11-29T01:00:00+00:00,4,11,Chicago Bulls,Indiana Pacers,108,107,False
 401910049,2026-27,regular_season,2026-11-28,2026-11-29T01:00:00+00:00,15,25,Milwaukee Bucks,Oklahoma City Thunder,119,111,False
 401910050,2026-27,regular_season,2026-11-28,2026-11-29T01:30:00+00:00,10,20,Houston Rockets,Philadelphia 76ers,131,93,False
+401910054,2026-27,regular_season,2026-11-29,2026-11-29T20:30:00+00:00,5,14,Cleveland Cavaliers,Miami Heat,119,124,False
+401910051,2026-27,regular_season,2026-11-29,2026-11-29T21:00:00+00:00,29,13,Memphis Grizzlies,Los Angeles Lakers,95,103,False
+401910052,2026-27,regular_season,2026-11-29,2026-11-29T21:00:00+00:00,24,2,San Antonio Spurs,Boston Celtics,126,105,False
+401910053,2026-27,regular_season,2026-11-29,2026-11-29T22:00:00+00:00,26,21,Utah Jazz,Phoenix Suns,112,105,False
+401910055,2026-27,regular_season,2026-11-29,2026-11-29T23:00:00+00:00,8,19,Detroit Pistons,Orlando Magic,101,108,False
+401910056,2026-27,regular_season,2026-11-29,2026-11-29T23:00:00+00:00,18,1,New York Knicks,Atlanta Hawks,108,132,False
+401910057,2026-27,regular_season,2026-11-29,2026-11-29T23:00:00+00:00,28,7,Toronto Raptors,Denver Nuggets,118,105,False
+401910058,2026-27,regular_season,2026-11-29,2026-11-29T23:00:00+00:00,22,3,Portland Trail Blazers,New Orleans Pelicans,112,109,False
+401910059,2026-27,regular_season,2026-11-29,2026-11-30T01:30:00+00:00,9,12,Golden State Warriors,LA Clippers,105,103,False
+401910060,2026-27,regular_season,2026-11-29,2026-11-30T02:00:00+00:00,23,16,Sacramento Kings,Minnesota Timberwolves,98,116,False
+401910061,2026-27,regular_season,2026-11-30,2026-12-01T00:00:00+00:00,30,27,Charlotte Hornets,Washington Wizards,115,103,False
+401910062,2026-27,regular_season,2026-11-30,2026-12-01T00:00:00+00:00,8,7,Detroit Pistons,Denver Nuggets,112,99,False
+401910063,2026-27,regular_season,2026-11-30,2026-12-01T00:30:00+00:00,17,25,Brooklyn Nets,Oklahoma City Thunder,101,109,False
+401910064,2026-27,regular_season,2026-11-30,2026-12-01T00:30:00+00:00,10,13,Houston Rockets,Los Angeles Lakers,110,105,False
+401910065,2026-27,regular_season,2026-11-30,2026-12-01T01:00:00+00:00,6,2,Dallas Mavericks,Boston Celtics,101,125,False
+401910066,2026-27,regular_season,2026-11-30,2026-12-01T01:00:00+00:00,15,24,Milwaukee Bucks,San Antonio Spurs,132,125,False
+401910067,2026-27,regular_season,2026-11-30,2026-12-01T03:00:00+00:00,23,3,Sacramento Kings,New Orleans Pelicans,105,113,False
