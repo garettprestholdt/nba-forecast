@@ -479,6 +479,22 @@
   "neutral": false,
   "state": "OR"
  },
+ "401909450": {
+  "arena": "State Farm Arena",
+  "city": "Atlanta",
+  "country": "",
+  "home_team_id": "1",
+  "neutral": false,
+  "state": "GA"
+ },
+ "401909451": {
+  "arena": "American Airlines Center",
+  "city": "Dallas",
+  "country": "",
+  "home_team_id": "6",
+  "neutral": false,
+  "state": "TX"
+ },
  "401909881": {
   "arena": "State Farm Arena",
   "city": "Atlanta",
