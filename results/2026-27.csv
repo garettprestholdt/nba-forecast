@@ -310,3 +310,14 @@ game_id,season,season_type,game_date,tipoff_utc,home_team_id,away_team_id,home_t
 401910073,2026-27,regular_season,2026-12-01,2026-12-02T02:00:00+00:00,21,12,Phoenix Suns,LA Clippers,94,104,False
 401910075,2026-27,regular_season,2026-12-01,2026-12-02T03:00:00+00:00,9,26,Golden State Warriors,Utah Jazz,110,114,False
 401910074,2026-27,regular_season,2026-12-01,2026-12-02T04:00:00+00:00,22,16,Portland Trail Blazers,Minnesota Timberwolves,104,113,False
+401910076,2026-27,regular_season,2026-12-02,2026-12-03T00:00:00+00:00,8,29,Detroit Pistons,Memphis Grizzlies,97,89,False
+401910077,2026-27,regular_season,2026-12-02,2026-12-03T00:00:00+00:00,20,7,Philadelphia 76ers,Denver Nuggets,119,103,False
+401910078,2026-27,regular_season,2026-12-02,2026-12-03T00:30:00+00:00,2,30,Boston Celtics,Charlotte Hornets,105,99,False
+401910079,2026-27,regular_season,2026-12-02,2026-12-03T01:00:00+00:00,6,19,Dallas Mavericks,Orlando Magic,96,104,False
+401910080,2026-27,regular_season,2026-12-02,2026-12-03T01:00:00+00:00,15,18,Milwaukee Bucks,New York Knicks,114,103,False
+401910081,2026-27,regular_season,2026-12-02,2026-12-03T01:00:00+00:00,3,13,New Orleans Pelicans,Los Angeles Lakers,123,129,False
+401910082,2026-27,regular_season,2026-12-02,2026-12-03T01:00:00+00:00,25,17,Oklahoma City Thunder,Brooklyn Nets,111,119,False
+401910085,2026-27,regular_season,2026-12-02,2026-12-03T01:00:00+00:00,1,11,Atlanta Hawks,Indiana Pacers,119,127,False
+401910088,2026-27,regular_season,2026-12-02,2026-12-03T01:00:00+00:00,24,28,San Antonio Spurs,Toronto Raptors,120,109,False
+401910083,2026-27,regular_season,2026-12-02,2026-12-03T02:00:00+00:00,21,23,Phoenix Suns,Sacramento Kings,116,101,False
+401910084,2026-27,regular_season,2026-12-02,2026-12-03T03:30:00+00:00,12,16,LA Clippers,Minnesota Timberwolves,122,124,False
