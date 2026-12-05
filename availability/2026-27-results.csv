@@ -298,3 +298,5 @@ game_id,player_id,played,minutes,reason,resolved_at
 401910087,3992,True,32,COACH'S DECISION,2026-12-04T23:06:55+00:00
 401910089,4066211,False,0,inactive (not in box score),2026-12-04T23:06:55+00:00
 401910086,5105841,False,0,inactive (not in box score),2026-12-04T23:06:55+00:00
+401909451,4432107,False,0,inactive (not in box score),2026-12-05T22:40:21+00:00
+401909451,3138160,False,0,inactive (not in box score),2026-12-05T22:40:21+00:00

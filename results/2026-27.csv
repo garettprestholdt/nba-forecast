@@ -324,3 +324,5 @@ game_id,season,season_type,game_date,tipoff_utc,home_team_id,away_team_id,home_t
 401910086,2026-27,regular_season,2026-12-03,2026-12-04T00:30:00+00:00,14,27,Miami Heat,Washington Wizards,125,121,False
 401910087,2026-27,regular_season,2026-12-03,2026-12-04T01:00:00+00:00,4,5,Chicago Bulls,Cleveland Cavaliers,104,116,False
 401910089,2026-27,regular_season,2026-12-03,2026-12-04T03:00:00+00:00,22,26,Portland Trail Blazers,Utah Jazz,118,109,False
+401909450,2026-27,regular_season,2026-12-04,2026-12-05T00:00:00+00:00,1,20,Atlanta Hawks,Philadelphia 76ers,107,98,False
+401909451,2026-27,regular_season,2026-12-04,2026-12-05T02:30:00+00:00,6,24,Dallas Mavericks,San Antonio Spurs,122,129,False

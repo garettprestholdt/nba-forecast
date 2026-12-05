@@ -1,0 +1,88 @@
+{
+  "recap_date": "2026-12-05",
+  "recap_date_label": "Saturday, December 5",
+  "last_night_date": "2026-12-04",
+  "last_night": [
+    {
+      "matchup": "Philadelphia 76ers at Atlanta Hawks",
+      "final_score": "Philadelphia 76ers 98, Atlanta Hawks 107",
+      "winner": "Atlanta Hawks",
+      "loser": "Philadelphia 76ers",
+      "margin": 9,
+      "elo_pick": "Atlanta Hawks",
+      "elo_chance_for_winner": "53%",
+      "elo_correct": true,
+      "upset_by_elo": false,
+      "market_chance_for_winner": "49%",
+      "market_correct": false,
+      "elo_minus_market_for_winner_points": "+5",
+      "elo_rating_change": {
+        "Atlanta Hawks": "+9",
+        "Philadelphia 76ers": "-9"
+      }
+    },
+    {
+      "matchup": "San Antonio Spurs at Dallas Mavericks",
+      "final_score": "San Antonio Spurs 129, Dallas Mavericks 122",
+      "winner": "San Antonio Spurs",
+      "loser": "Dallas Mavericks",
+      "margin": 7,
+      "elo_pick": "San Antonio Spurs",
+      "elo_chance_for_winner": "75%",
+      "elo_correct": true,
+      "upset_by_elo": false,
+      "market_chance_for_winner": "74%",
+      "market_correct": true,
+      "elo_minus_market_for_winner_points": "+1",
+      "elo_rating_change": {
+        "Dallas Mavericks": "-4",
+        "San Antonio Spurs": "+4"
+      }
+    }
+  ],
+  "last_night_summary": {
+    "games": 2,
+    "elo_correct": 2,
+    "games_with_market": 2,
+    "market_correct": 1,
+    "upsets_by_elo": 0
+  },
+  "tonight": [
+    {
+      "matchup": "Boston Celtics at Detroit Pistons",
+      "tip_off": "7:30 PM ET",
+      "elo_pick": "Detroit Pistons",
+      "elo_chance_for_pick": "54%",
+      "market_chance_for_elo_pick": "35%",
+      "elo_minus_market_points": "+19"
+    },
+    {
+      "matchup": "Memphis Grizzlies at Portland Trail Blazers",
+      "tip_off": "10:00 PM ET",
+      "elo_pick": "Portland Trail Blazers",
+      "elo_chance_for_pick": "68%",
+      "market_chance_for_elo_pick": "60%",
+      "elo_minus_market_points": "+8"
+    }
+  ],
+  "tonight_summary": {
+    "games": 2
+  },
+  "tonight_highlights": {
+    "closest_game": "Boston Celtics at Detroit Pistons",
+    "biggest_elo_market_disagreement": "Boston Celtics at Detroit Pistons"
+  },
+  "season_to_date": {
+    "games_scored": 242,
+    "elo_log_loss": "0.618",
+    "elo_pick_accuracy": "69%",
+    "coin_flip_log_loss": "0.693",
+    "games_with_market": 242,
+    "elo_log_loss_on_market_games": "0.618",
+    "market_log_loss_on_market_games": "0.584"
+  },
+  "home_court": {
+    "elo_points": "32",
+    "home_chance_between_equal_teams": "55%"
+  }
+}
