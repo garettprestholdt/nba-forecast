@@ -326,3 +326,5 @@ game_id,season,season_type,game_date,tipoff_utc,home_team_id,away_team_id,home_t
 401910089,2026-27,regular_season,2026-12-03,2026-12-04T03:00:00+00:00,22,26,Portland Trail Blazers,Utah Jazz,118,109,False
 401909450,2026-27,regular_season,2026-12-04,2026-12-05T00:00:00+00:00,1,20,Atlanta Hawks,Philadelphia 76ers,107,98,False
 401909451,2026-27,regular_season,2026-12-04,2026-12-05T02:30:00+00:00,6,24,Dallas Mavericks,San Antonio Spurs,122,129,False
+401909452,2026-27,regular_season,2026-12-05,2026-12-06T00:30:00+00:00,8,2,Detroit Pistons,Boston Celtics,103,117,False
+401909453,2026-27,regular_season,2026-12-05,2026-12-06T03:00:00+00:00,22,29,Portland Trail Blazers,Memphis Grizzlies,88,102,False
