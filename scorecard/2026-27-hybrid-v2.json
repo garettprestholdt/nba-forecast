@@ -1,8 +1,8 @@
 {
   "season": "2026-27",
   "model": "hybrid-lineup-v2",
-  "updated_at": "2026-12-08T04:55:49+00:00",
-  "games_predicted": 245,
+  "updated_at": "2026-12-08T06:23:54+00:00",
+  "games_predicted": 247,
   "games_scored": 245,
   "hybrid": {
     "log_loss": 0.59408,

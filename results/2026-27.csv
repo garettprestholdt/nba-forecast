@@ -335,3 +335,7 @@ game_id,season,season_type,game_date,tipoff_utc,home_team_id,away_team_id,home_t
 401937100,2026-27,regular_season,2026-12-06,2026-12-07T00:00:00+00:00,16,12,Minnesota Timberwolves,LA Clippers,105,104,False
 401937101,2026-27,regular_season,2026-12-06,2026-12-07T00:00:00+00:00,25,13,Oklahoma City Thunder,Los Angeles Lakers,113,117,False
 401937102,2026-27,regular_season,2026-12-06,2026-12-07T02:00:00+00:00,7,23,Denver Nuggets,Sacramento Kings,115,102,False
+401937103,2026-27,regular_season,2026-12-07,2026-12-08T00:00:00+00:00,11,14,Indiana Pacers,Miami Heat,138,110,False
+401937104,2026-27,regular_season,2026-12-07,2026-12-08T00:30:00+00:00,28,30,Toronto Raptors,Charlotte Hornets,117,111,False
+401937105,2026-27,regular_season,2026-12-07,2026-12-08T01:00:00+00:00,4,17,Chicago Bulls,Brooklyn Nets,91,118,False
+401937106,2026-27,regular_season,2026-12-07,2026-12-08T01:00:00+00:00,3,9,New Orleans Pelicans,Golden State Warriors,119,120,False

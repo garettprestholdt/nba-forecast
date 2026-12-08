@@ -1,0 +1,51 @@
+{
+  "recap_date": "2026-12-08",
+  "recap_date_label": "Tuesday, December 8",
+  "last_night_date": "2026-12-07",
+  "last_night": [],
+  "last_night_summary": {
+    "games": 0,
+    "elo_correct": 0,
+    "games_with_market": 0,
+    "market_correct": 0,
+    "upsets_by_elo": 0
+  },
+  "tonight": [
+    {
+      "matchup": "Boston Celtics at Atlanta Hawks",
+      "tip_off": "7:00 PM ET",
+      "elo_pick": "Boston Celtics",
+      "elo_chance_for_pick": "55%",
+      "market_chance_for_elo_pick": "64%",
+      "elo_minus_market_points": "-9"
+    },
+    {
+      "matchup": "San Antonio Spurs at Memphis Grizzlies",
+      "tip_off": "9:30 PM ET",
+      "elo_pick": "San Antonio Spurs",
+      "elo_chance_for_pick": "70%",
+      "market_chance_for_elo_pick": "74%",
+      "elo_minus_market_points": "-4"
+    }
+  ],
+  "tonight_summary": {
+    "games": 2
+  },
+  "tonight_highlights": {
+    "closest_game": "Boston Celtics at Atlanta Hawks",
+    "biggest_elo_market_disagreement": "Boston Celtics at Atlanta Hawks"
+  },
+  "season_to_date": {
+    "games_scored": 249,
+    "elo_log_loss": "0.623",
+    "elo_pick_accuracy": "68%",
+    "coin_flip_log_loss": "0.693",
+    "games_with_market": 249,
+    "elo_log_loss_on_market_games": "0.623",
+    "market_log_loss_on_market_games": "0.586"
+  },
+  "home_court": {
+    "elo_points": "31",
+    "home_chance_between_equal_teams": "55%"
+  }
+}
