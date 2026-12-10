@@ -117,7 +117,7 @@
    "name": "Norman Powell",
    "position": "G",
    "short": "N. Powell",
-   "status": "Out",
+   "status": "",
    "team_id": "4",
    "weight_lb": "215"
   },
@@ -128,7 +128,7 @@
    "name": "Javonte Green",
    "position": "G",
    "short": "J. Green",
-   "status": "Day-To-Day",
+   "status": "Out",
    "team_id": "8",
    "weight_lb": "205"
   },
@@ -392,7 +392,7 @@
    "name": "Luke Kornet",
    "position": "C",
    "short": "L. Kornet",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "24",
    "weight_lb": "270"
   },
@@ -513,7 +513,7 @@
    "name": "Gary Payton II",
    "position": "G",
    "short": "G. Payton II",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "9",
    "weight_lb": "195"
   },
@@ -634,7 +634,7 @@
    "name": "Caleb Martin",
    "position": "F",
    "short": "C. Martin",
-   "status": "Out",
+   "status": "",
    "team_id": "6",
    "weight_lb": "205"
   },
@@ -832,7 +832,7 @@
    "name": "Dejounte Murray",
    "position": "G",
    "short": "D. Murray",
-   "status": "Out",
+   "status": "",
    "team_id": "21",
    "weight_lb": "180"
   },
@@ -997,7 +997,7 @@
    "name": "Jamal Murray",
    "position": "G",
    "short": "J. Murray",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "7",
    "weight_lb": "215"
   },
@@ -1008,7 +1008,7 @@
    "name": "Luka Doncic",
    "position": "G",
    "short": "L. Doncic",
-   "status": "",
+   "status": "Out",
    "team_id": "13",
    "weight_lb": "230"
   },
@@ -1052,7 +1052,7 @@
    "name": "Jrue Holiday",
    "position": "G",
    "short": "J. Holiday",
-   "status": "Day-To-Day",
+   "status": "Out",
    "team_id": "22",
    "weight_lb": "220"
   },
@@ -1613,7 +1613,7 @@
    "name": "P.J. Washington",
    "position": "F",
    "short": "P.J. Washington",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "6",
    "weight_lb": "230"
   },
@@ -1635,7 +1635,7 @@
    "name": "Deandre Ayton",
    "position": "C",
    "short": "D. Ayton",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "27",
    "weight_lb": "252"
   },
@@ -1668,7 +1668,7 @@
    "name": "Paul Reed",
    "position": "F",
    "short": "P. Reed",
-   "status": "Day-To-Day",
+   "status": "Out",
    "team_id": "8",
    "weight_lb": "210"
   },
@@ -1888,7 +1888,7 @@
    "name": "Keldon Johnson",
    "position": "F",
    "short": "K. Johnson",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "24",
    "weight_lb": "215"
   },
@@ -2229,7 +2229,7 @@
    "name": "Jaden McDaniels",
    "position": "F",
    "short": "J. McDaniels",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "16",
    "weight_lb": "185"
   },
@@ -2383,7 +2383,7 @@
    "name": "Scotty Pippen Jr.",
    "position": "G",
    "short": "S. Pippen Jr.",
-   "status": "Out",
+   "status": "",
    "team_id": "29",
    "weight_lb": "170"
   },
@@ -2438,7 +2438,7 @@
    "name": "Marcus Sasser",
    "position": "G",
    "short": "M. Sasser",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "6",
    "weight_lb": "195"
   },
@@ -2529,17 +2529,6 @@
    "status": "",
    "team_id": "25",
    "weight_lb": "220"
-  },
-  "4432187": {
-   "dob": "2001-10-08",
-   "height_in": "75",
-   "jersey": "26",
-   "name": "Reece Beekman",
-   "position": "G",
-   "short": "R. Beekman",
-   "status": "",
-   "team_id": "27",
-   "weight_lb": "190"
   },
   "4432194": {
    "dob": "2001-11-06",
@@ -2735,7 +2724,7 @@
    "name": "Terrence Shannon Jr.",
    "position": "G",
    "short": "T. Shannon Jr.",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "16",
    "weight_lb": "215"
   },
@@ -3395,7 +3384,7 @@
    "name": "Bennedict Mathurin",
    "position": "G",
    "short": "B. Mathurin",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "3",
    "weight_lb": "210"
   },
@@ -3780,7 +3769,7 @@
    "name": "Craig Porter Jr.",
    "position": "G",
    "short": "C. Porter Jr.",
-   "status": "",
+   "status": "Out",
    "team_id": "5",
    "weight_lb": "180"
   },
@@ -4209,7 +4198,7 @@
    "name": "Josh Giddey",
    "position": "G",
    "short": "J. Giddey",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "4",
    "weight_lb": "216"
   },
@@ -4286,7 +4275,7 @@
    "name": "Walter Clayton Jr.",
    "position": "G",
    "short": "W. Clayton Jr.",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "6",
    "weight_lb": "195"
   },
@@ -4363,7 +4352,7 @@
    "name": "Cedric Coward",
    "position": "F",
    "short": "C. Coward",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "29",
    "weight_lb": "206"
   },
@@ -4451,7 +4440,7 @@
    "name": "Karlo Matkovic",
    "position": "F",
    "short": "K. Matkovic",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "3",
    "weight_lb": "231"
   },
@@ -4473,7 +4462,7 @@
    "name": "Dylan Harper",
    "position": "G",
    "short": "D. Harper",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "24",
    "weight_lb": "220"
   },
@@ -4572,7 +4561,7 @@
    "name": "Adou Thiero",
    "position": "F",
    "short": "A. Thiero",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "13",
    "weight_lb": "220"
   },
@@ -4869,7 +4858,7 @@
    "name": "Adem Bona",
    "position": "C",
    "short": "A. Bona",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "20",
    "weight_lb": "239"
   },
@@ -5070,6 +5059,17 @@
    "status": "",
    "team_id": "2",
    "weight_lb": "210"
+  },
+  "5106708": {
+   "dob": "2001-10-30",
+   "height_in": "79",
+   "jersey": "14",
+   "name": "John Ukomadu",
+   "position": "F",
+   "short": "J. Ukomadu",
+   "status": "",
+   "team_id": "27",
+   "weight_lb": "195"
   },
   "5107157": {
    "dob": "2004-06-15",
@@ -5434,17 +5434,6 @@
    "team_id": "30",
    "weight_lb": "228"
   },
-  "5177362": {
-   "dob": "2000-09-22",
-   "height_in": "79",
-   "jersey": "12",
-   "name": "Riley Minix",
-   "position": "F",
-   "short": "R. Minix",
-   "status": "",
-   "team_id": "5",
-   "weight_lb": "230"
-  },
   "5203685": {
    "dob": "2006-09-14",
    "height_in": "86",
@@ -5661,7 +5650,7 @@
    "name": "Joan Beringer",
    "position": "F",
    "short": "J. Beringer",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "16",
    "weight_lb": "230"
   },
@@ -5831,5 +5820,5 @@
    "weight_lb": "222"
   }
  },
- "updated_at": "2026-12-08T06:23:28+00:00"
+ "updated_at": "2026-12-10T06:12:15+00:00"
 }

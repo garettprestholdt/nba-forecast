@@ -511,6 +511,14 @@
   "neutral": false,
   "state": "OR"
  },
+ "401909456": {
+  "arena": "Hinkle Fieldhouse",
+  "city": "Indianapolis",
+  "country": "",
+  "home_team_id": "2",
+  "neutral": true,
+  "state": "IN"
+ },
  "401909881": {
   "arena": "State Farm Arena",
   "city": "Atlanta",
@@ -2176,6 +2184,70 @@
   "state": "TX"
  },
  "401910089": {
+  "arena": "Moda Center",
+  "city": "Portland",
+  "country": "",
+  "home_team_id": "22",
+  "neutral": false,
+  "state": "OR"
+ },
+ "401910090": {
+  "arena": "FedExForum",
+  "city": "Memphis",
+  "country": "",
+  "home_team_id": "29",
+  "neutral": false,
+  "state": "TN"
+ },
+ "401910091": {
+  "arena": "Capital One Arena",
+  "city": "Washington",
+  "country": "",
+  "home_team_id": "27",
+  "neutral": false,
+  "state": "DC"
+ },
+ "401910092": {
+  "arena": "Xfinity Mobile Arena",
+  "city": "Philadelphia",
+  "country": "",
+  "home_team_id": "20",
+  "neutral": false,
+  "state": "PA"
+ },
+ "401910093": {
+  "arena": "Rocket Arena",
+  "city": "Cleveland",
+  "country": "",
+  "home_team_id": "5",
+  "neutral": false,
+  "state": "OH"
+ },
+ "401910094": {
+  "arena": "Kaseya Center",
+  "city": "Miami",
+  "country": "",
+  "home_team_id": "14",
+  "neutral": false,
+  "state": "FL"
+ },
+ "401910095": {
+  "arena": "Mortgage Matchup Center",
+  "city": "Phoenix",
+  "country": "",
+  "home_team_id": "21",
+  "neutral": false,
+  "state": "AZ"
+ },
+ "401910096": {
+  "arena": "Delta Center",
+  "city": "Salt Lake City",
+  "country": "",
+  "home_team_id": "26",
+  "neutral": false,
+  "state": "UT"
+ },
+ "401910097": {
   "arena": "Moda Center",
   "city": "Portland",
   "country": "",

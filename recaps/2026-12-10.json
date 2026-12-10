@@ -1,0 +1,139 @@
+{
+  "recap_date": "2026-12-10",
+  "recap_date_label": "Thursday, December 10",
+  "last_night_date": "2026-12-09",
+  "last_night": [],
+  "last_night_summary": {
+    "games": 0,
+    "elo_correct": 0,
+    "games_with_market": 0,
+    "market_correct": 0,
+    "upsets_by_elo": 0
+  },
+  "tonight": [
+    {
+      "matchup": "New York Knicks at Charlotte Hornets",
+      "tip_off": "7:00 PM ET",
+      "elo_pick": "New York Knicks",
+      "elo_chance_for_pick": "69%",
+      "market_chance_for_elo_pick": "63%",
+      "elo_minus_market_points": "+5"
+    },
+    {
+      "matchup": "Chicago Bulls at Orlando Magic",
+      "tip_off": "7:00 PM ET",
+      "elo_pick": "Orlando Magic",
+      "elo_chance_for_pick": "72%",
+      "market_chance_for_elo_pick": "74%",
+      "elo_minus_market_points": "-3"
+    },
+    {
+      "matchup": "Indiana Pacers at Washington Wizards",
+      "tip_off": "7:00 PM ET",
+      "elo_pick": "Indiana Pacers",
+      "elo_chance_for_pick": "59%",
+      "market_chance_for_elo_pick": "64%",
+      "elo_minus_market_points": "-5"
+    },
+    {
+      "matchup": "Detroit Pistons at Philadelphia 76ers",
+      "tip_off": "7:00 PM ET",
+      "elo_pick": "Detroit Pistons",
+      "elo_chance_for_pick": "52%",
+      "market_chance_for_elo_pick": "35%",
+      "elo_minus_market_points": "+16"
+    },
+    {
+      "matchup": "New Orleans Pelicans at Brooklyn Nets",
+      "tip_off": "7:30 PM ET",
+      "elo_pick": "Brooklyn Nets",
+      "elo_chance_for_pick": "54%",
+      "market_chance_for_elo_pick": "51%",
+      "elo_minus_market_points": "+3"
+    },
+    {
+      "matchup": "Cleveland Cavaliers at Miami Heat",
+      "tip_off": "7:30 PM ET",
+      "elo_pick": "Miami Heat",
+      "elo_chance_for_pick": "61%",
+      "market_chance_for_elo_pick": "53%",
+      "elo_minus_market_points": "+8"
+    },
+    {
+      "matchup": "Toronto Raptors at Milwaukee Bucks",
+      "tip_off": "8:00 PM ET",
+      "elo_pick": "Toronto Raptors",
+      "elo_chance_for_pick": "66%",
+      "market_chance_for_elo_pick": "70%",
+      "elo_minus_market_points": "-4"
+    },
+    {
+      "matchup": "Portland Trail Blazers at Dallas Mavericks",
+      "tip_off": "8:00 PM ET",
+      "elo_pick": "Portland Trail Blazers",
+      "elo_chance_for_pick": "61%",
+      "market_chance_for_elo_pick": "48%",
+      "elo_minus_market_points": "+13"
+    },
+    {
+      "matchup": "Oklahoma City Thunder at Phoenix Suns",
+      "tip_off": "9:00 PM ET",
+      "elo_pick": "Oklahoma City Thunder",
+      "elo_chance_for_pick": "54%",
+      "market_chance_for_elo_pick": "59%",
+      "elo_minus_market_points": "-5"
+    },
+    {
+      "matchup": "Denver Nuggets at Golden State Warriors",
+      "tip_off": "10:00 PM ET",
+      "elo_pick": "Denver Nuggets",
+      "elo_chance_for_pick": "56%",
+      "market_chance_for_elo_pick": "52%",
+      "elo_minus_market_points": "+3"
+    },
+    {
+      "matchup": "Utah Jazz at Los Angeles Lakers",
+      "tip_off": "10:00 PM ET",
+      "elo_pick": "Los Angeles Lakers",
+      "elo_chance_for_pick": "82%",
+      "market_chance_for_elo_pick": "68%",
+      "elo_minus_market_points": "+14"
+    },
+    {
+      "matchup": "Minnesota Timberwolves at Sacramento Kings",
+      "tip_off": "10:00 PM ET",
+      "elo_pick": "Minnesota Timberwolves",
+      "elo_chance_for_pick": "86%",
+      "market_chance_for_elo_pick": "78%",
+      "elo_minus_market_points": "+8"
+    },
+    {
+      "matchup": "Houston Rockets at LA Clippers",
+      "tip_off": "10:30 PM ET",
+      "elo_pick": "Houston Rockets",
+      "elo_chance_for_pick": "76%",
+      "market_chance_for_elo_pick": "77%",
+      "elo_minus_market_points": "-1"
+    }
+  ],
+  "tonight_summary": {
+    "games": 13
+  },
+  "tonight_highlights": {
+    "closest_game": "Detroit Pistons at Philadelphia 76ers",
+    "biggest_elo_market_disagreement": "Detroit Pistons at Philadelphia 76ers"
+  },
+  "season_to_date": {
+    "games_scored": 251,
+    "elo_log_loss": "0.622",
+    "elo_pick_accuracy": "68%",
+    "coin_flip_log_loss": "0.693",
+    "games_with_market": 251,
+    "elo_log_loss_on_market_games": "0.622",
+    "market_log_loss_on_market_games": "0.585"
+  },
+  "home_court": {
+    "elo_points": "31",
+    "home_chance_between_equal_teams": "54%"
+  }
+}
