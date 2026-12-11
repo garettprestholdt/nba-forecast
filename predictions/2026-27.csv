@@ -263,3 +263,4 @@ game_id,season,season_type,game_date,tipoff_utc,home_team_id,away_team_id,home_t
 401937115,2026-27,regular_season,2026-12-10,2026-12-11T03:00:00+00:00,13,26,Los Angeles Lakers,Utah Jazz,False,0.818756,1608.2,1377.4,31.15,0.678733,9,elo-adaptive-v1,2026-12-09,2026-12-10T06:12:05+00:00,cb1c7d2d2878
 401937116,2026-27,regular_season,2026-12-10,2026-12-11T03:00:00+00:00,23,16,Sacramento Kings,Minnesota Timberwolves,False,0.142579,1288.71,1631.52,31.15,0.224453,9,elo-adaptive-v1,2026-12-09,2026-12-10T06:12:05+00:00,cb1c7d2d2878
 401937117,2026-27,regular_season,2026-12-10,2026-12-11T03:30:00+00:00,12,10,LA Clippers,Houston Rockets,False,0.243623,1420.87,1648.83,31.15,0.231054,9,elo-adaptive-v1,2026-12-09,2026-12-10T06:12:05+00:00,cb1c7d2d2878
+401909456,2026-27,regular_season,2026-12-11,2026-12-12T01:00:00+00:00,2,24,Boston Celtics,San Antonio Spurs,True,0.414319,1648.35,1708.48,0.0,0.44232,8,elo-adaptive-v1,2026-12-10,2026-12-11T07:59:34+00:00,cb1c7d2d2878

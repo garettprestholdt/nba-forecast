@@ -1,0 +1,278 @@
+{
+  "recap_date": "2026-12-11",
+  "recap_date_label": "Friday, December 11",
+  "last_night_date": "2026-12-10",
+  "last_night": [
+    {
+      "matchup": "New York Knicks at Charlotte Hornets",
+      "final_score": "New York Knicks 114, Charlotte Hornets 103",
+      "winner": "New York Knicks",
+      "loser": "Charlotte Hornets",
+      "margin": 11,
+      "elo_pick": "New York Knicks",
+      "elo_chance_for_winner": "69%",
+      "elo_correct": true,
+      "upset_by_elo": false,
+      "market_chance_for_winner": "63%",
+      "market_correct": true,
+      "elo_minus_market_for_winner_points": "+5",
+      "elo_rating_change": {
+        "Charlotte Hornets": "-6",
+        "New York Knicks": "+6"
+      }
+    },
+    {
+      "matchup": "Chicago Bulls at Orlando Magic",
+      "final_score": "Chicago Bulls 106, Orlando Magic 101",
+      "winner": "Chicago Bulls",
+      "loser": "Orlando Magic",
+      "margin": 5,
+      "elo_pick": "Orlando Magic",
+      "elo_chance_for_winner": "28%",
+      "elo_correct": false,
+      "upset_by_elo": true,
+      "market_chance_for_winner": "26%",
+      "market_correct": false,
+      "elo_minus_market_for_winner_points": "+3",
+      "elo_rating_change": {
+        "Orlando Magic": "-12",
+        "Chicago Bulls": "+12"
+      }
+    },
+    {
+      "matchup": "Indiana Pacers at Washington Wizards",
+      "final_score": "Indiana Pacers 105, Washington Wizards 106",
+      "winner": "Washington Wizards",
+      "loser": "Indiana Pacers",
+      "margin": 1,
+      "elo_pick": "Indiana Pacers",
+      "elo_chance_for_winner": "41%",
+      "elo_correct": false,
+      "upset_by_elo": false,
+      "market_chance_for_winner": "36%",
+      "market_correct": false,
+      "elo_minus_market_for_winner_points": "+5",
+      "elo_rating_change": {
+        "Washington Wizards": "+5",
+        "Indiana Pacers": "-5"
+      }
+    },
+    {
+      "matchup": "Detroit Pistons at Philadelphia 76ers",
+      "final_score": "Detroit Pistons 110, Philadelphia 76ers 93",
+      "winner": "Detroit Pistons",
+      "loser": "Philadelphia 76ers",
+      "margin": 17,
+      "elo_pick": "Detroit Pistons",
+      "elo_chance_for_winner": "52%",
+      "elo_correct": true,
+      "upset_by_elo": false,
+      "market_chance_for_winner": "35%",
+      "market_correct": false,
+      "elo_minus_market_for_winner_points": "+16",
+      "elo_rating_change": {
+        "Philadelphia 76ers": "-14",
+        "Detroit Pistons": "+14"
+      }
+    },
+    {
+      "matchup": "New Orleans Pelicans at Brooklyn Nets",
+      "final_score": "New Orleans Pelicans 116, Brooklyn Nets 121",
+      "winner": "Brooklyn Nets",
+      "loser": "New Orleans Pelicans",
+      "margin": 5,
+      "elo_pick": "Brooklyn Nets",
+      "elo_chance_for_winner": "54%",
+      "elo_correct": true,
+      "upset_by_elo": false,
+      "market_chance_for_winner": "51%",
+      "market_correct": true,
+      "elo_minus_market_for_winner_points": "+3",
+      "elo_rating_change": {
+        "Brooklyn Nets": "+6",
+        "New Orleans Pelicans": "-6"
+      }
+    },
+    {
+      "matchup": "Cleveland Cavaliers at Miami Heat",
+      "final_score": "Cleveland Cavaliers 89, Miami Heat 139",
+      "winner": "Miami Heat",
+      "loser": "Cleveland Cavaliers",
+      "margin": 50,
+      "elo_pick": "Miami Heat",
+      "elo_chance_for_winner": "61%",
+      "elo_correct": true,
+      "upset_by_elo": false,
+      "market_chance_for_winner": "53%",
+      "market_correct": true,
+      "elo_minus_market_for_winner_points": "+8",
+      "elo_rating_change": {
+        "Miami Heat": "+23",
+        "Cleveland Cavaliers": "-23"
+      }
+    },
+    {
+      "matchup": "Toronto Raptors at Milwaukee Bucks",
+      "final_score": "Toronto Raptors 130, Milwaukee Bucks 119",
+      "winner": "Toronto Raptors",
+      "loser": "Milwaukee Bucks",
+      "margin": 11,
+      "elo_pick": "Toronto Raptors",
+      "elo_chance_for_winner": "66%",
+      "elo_correct": true,
+      "upset_by_elo": false,
+      "market_chance_for_winner": "70%",
+      "market_correct": true,
+      "elo_minus_market_for_winner_points": "-4",
+      "elo_rating_change": {
+        "Milwaukee Bucks": "-7",
+        "Toronto Raptors": "+7"
+      }
+    },
+    {
+      "matchup": "Portland Trail Blazers at Dallas Mavericks",
+      "final_score": "Portland Trail Blazers 95, Dallas Mavericks 129",
+      "winner": "Dallas Mavericks",
+      "loser": "Portland Trail Blazers",
+      "margin": 34,
+      "elo_pick": "Portland Trail Blazers",
+      "elo_chance_for_winner": "39%",
+      "elo_correct": false,
+      "upset_by_elo": false,
+      "market_chance_for_winner": "52%",
+      "market_correct": true,
+      "elo_minus_market_for_winner_points": "-13",
+      "elo_rating_change": {
+        "Dallas Mavericks": "+31",
+        "Portland Trail Blazers": "-31"
+      }
+    },
+    {
+      "matchup": "Oklahoma City Thunder at Phoenix Suns",
+      "final_score": "Oklahoma City Thunder 123, Phoenix Suns 104",
+      "winner": "Oklahoma City Thunder",
+      "loser": "Phoenix Suns",
+      "margin": 19,
+      "elo_pick": "Oklahoma City Thunder",
+      "elo_chance_for_winner": "54%",
+      "elo_correct": true,
+      "upset_by_elo": false,
+      "market_chance_for_winner": "59%",
+      "market_correct": true,
+      "elo_minus_market_for_winner_points": "-5",
+      "elo_rating_change": {
+        "Phoenix Suns": "-14",
+        "Oklahoma City Thunder": "+14"
+      }
+    },
+    {
+      "matchup": "Denver Nuggets at Golden State Warriors",
+      "final_score": "Denver Nuggets 117, Golden State Warriors 142",
+      "winner": "Golden State Warriors",
+      "loser": "Denver Nuggets",
+      "margin": 25,
+      "elo_pick": "Denver Nuggets",
+      "elo_chance_for_winner": "44%",
+      "elo_correct": false,
+      "upset_by_elo": false,
+      "market_chance_for_winner": "48%",
+      "market_correct": false,
+      "elo_minus_market_for_winner_points": "-3",
+      "elo_rating_change": {
+        "Golden State Warriors": "+22",
+        "Denver Nuggets": "-22"
+      }
+    },
+    {
+      "matchup": "Utah Jazz at Los Angeles Lakers",
+      "final_score": "Utah Jazz 120, Los Angeles Lakers 119",
+      "winner": "Utah Jazz",
+      "loser": "Los Angeles Lakers",
+      "margin": 1,
+      "elo_pick": "Los Angeles Lakers",
+      "elo_chance_for_winner": "18%",
+      "elo_correct": false,
+      "upset_by_elo": true,
+      "market_chance_for_winner": "32%",
+      "market_correct": false,
+      "elo_minus_market_for_winner_points": "-14",
+      "elo_rating_change": {
+        "Los Angeles Lakers": "-8",
+        "Utah Jazz": "+8"
+      }
+    },
+    {
+      "matchup": "Minnesota Timberwolves at Sacramento Kings",
+      "final_score": "Minnesota Timberwolves 106, Sacramento Kings 109",
+      "winner": "Sacramento Kings",
+      "loser": "Minnesota Timberwolves",
+      "margin": 3,
+      "elo_pick": "Minnesota Timberwolves",
+      "elo_chance_for_winner": "14%",
+      "elo_correct": false,
+      "upset_by_elo": true,
+      "market_chance_for_winner": "22%",
+      "market_correct": false,
+      "elo_minus_market_for_winner_points": "-8",
+      "elo_rating_change": {
+        "Sacramento Kings": "+13",
+        "Minnesota Timberwolves": "-13"
+      }
+    },
+    {
+      "matchup": "Houston Rockets at LA Clippers",
+      "final_score": "Houston Rockets 127, LA Clippers 113",
+      "winner": "Houston Rockets",
+      "loser": "LA Clippers",
+      "margin": 14,
+      "elo_pick": "Houston Rockets",
+      "elo_chance_for_winner": "76%",
+      "elo_correct": true,
+      "upset_by_elo": false,
+      "market_chance_for_winner": "77%",
+      "market_correct": true,
+      "elo_minus_market_for_winner_points": "-1",
+      "elo_rating_change": {
+        "LA Clippers": "-5",
+        "Houston Rockets": "+5"
+      }
+    }
+  ],
+  "last_night_summary": {
+    "games": 13,
+    "elo_correct": 7,
+    "games_with_market": 13,
+    "market_correct": 7,
+    "upsets_by_elo": 3
+  },
+  "tonight": [
+    {
+      "matchup": "San Antonio Spurs at Boston Celtics",
+      "tip_off": "8:00 PM ET",
+      "elo_pick": "San Antonio Spurs",
+      "elo_chance_for_pick": "59%",
+      "market_chance_for_elo_pick": "56%",
+      "elo_minus_market_points": "+3"
+    }
+  ],
+  "tonight_summary": {
+    "games": 1
+  },
+  "tonight_highlights": {
+    "closest_game": "San Antonio Spurs at Boston Celtics",
+    "biggest_elo_market_disagreement": "San Antonio Spurs at Boston Celtics"
+  },
+  "season_to_date": {
+    "games_scored": 264,
+    "elo_log_loss": "0.633",
+    "elo_pick_accuracy": "67%",
+    "coin_flip_log_loss": "0.693",
+    "games_with_market": 264,
+    "elo_log_loss_on_market_games": "0.633",
+    "market_log_loss_on_market_games": "0.595"
+  },
+  "home_court": {
+    "elo_points": "31",
+    "home_chance_between_equal_teams": "54%"
+  }
+}
