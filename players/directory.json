@@ -194,7 +194,7 @@
    "name": "Jerami Grant",
    "position": "F",
    "short": "J. Grant",
-   "status": "Out",
+   "status": "",
    "team_id": "29",
    "weight_lb": "213"
   },
@@ -425,7 +425,7 @@
    "name": "Jusuf Nurkic",
    "position": "C",
    "short": "J. Nurkic",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "26",
    "weight_lb": "290"
   },
@@ -524,7 +524,7 @@
    "name": "Kyle Kuzma",
    "position": "F",
    "short": "K. Kuzma",
-   "status": "",
+   "status": "Out",
    "team_id": "15",
    "weight_lb": "221"
   },
@@ -828,7 +828,7 @@
   "3907497": {
    "dob": "1996-09-19",
    "height_in": "76",
-   "jersey": "",
+   "jersey": "5",
    "name": "Dejounte Murray",
    "position": "G",
    "short": "D. Murray",
@@ -1052,7 +1052,7 @@
    "name": "Jrue Holiday",
    "position": "G",
    "short": "J. Holiday",
-   "status": "Day-To-Day",
+   "status": "Out",
    "team_id": "22",
    "weight_lb": "220"
   },
@@ -1195,7 +1195,7 @@
    "name": "De'Aaron Fox",
    "position": "G",
    "short": "D. Fox",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "24",
    "weight_lb": "190"
   },
@@ -1510,7 +1510,7 @@
   "4277956": {
    "dob": "1999-06-19",
    "height_in": "76",
-   "jersey": "",
+   "jersey": "3",
    "name": "Jordan Poole",
    "position": "G",
    "short": "J. Poole",
@@ -2148,7 +2148,7 @@
   "4397688": {
    "dob": "2000-06-18",
    "height_in": "80",
-   "jersey": "",
+   "jersey": "25",
    "name": "Trey Murphy III",
    "position": "F",
    "short": "T. Murphy III",
@@ -2185,7 +2185,7 @@
    "name": "Charles Bassey",
    "position": "C",
    "short": "C. Bassey",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "9",
    "weight_lb": "230"
   },
@@ -2405,7 +2405,7 @@
    "name": "Miles McBride",
    "position": "G",
    "short": "M. McBride",
-   "status": "",
+   "status": "Out",
    "team_id": "18",
    "weight_lb": "195"
   },
@@ -3197,7 +3197,7 @@
    "name": "Alex Morales",
    "position": "G",
    "short": "A. Morales",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "19",
    "weight_lb": "180"
   },
@@ -3340,7 +3340,7 @@
    "name": "Pelle Larsson",
    "position": "G",
    "short": "P. Larsson",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "14",
    "weight_lb": "215"
   },
@@ -4308,7 +4308,7 @@
    "name": "Dalton Knecht",
    "position": "F",
    "short": "D. Knecht",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "18",
    "weight_lb": "215"
   },
@@ -4462,7 +4462,7 @@
    "name": "Dylan Harper",
    "position": "G",
    "short": "D. Harper",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "24",
    "weight_lb": "220"
   },
@@ -4737,7 +4737,7 @@
    "name": "Victor Wembanyama",
    "position": "F",
    "short": "V. Wembanyama",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "24",
    "weight_lb": "240"
   },
@@ -5820,5 +5820,5 @@
    "weight_lb": "222"
   }
  },
- "updated_at": "2026-12-11T07:59:42+00:00"
+ "updated_at": "2026-12-12T08:08:57+00:00"
 }
