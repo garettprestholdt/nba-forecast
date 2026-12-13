@@ -1,22 +1,22 @@
 {
   "season": "2026-27",
-  "updated_at": "2026-12-12T08:09:31+00:00",
-  "calls_logged": 336,
-  "calls_scored": 323,
-  "played_rate": 0.554,
+  "updated_at": "2026-12-13T06:21:11+00:00",
+  "calls_logged": 344,
+  "calls_scored": 336,
+  "played_rate": 0.548,
   "keyword_rule_all": {
-    "log_loss": 0.5891,
-    "brier": 0.204
+    "log_loss": 0.5951,
+    "brier": 0.2062
   },
   "head_to_head": {
-    "calls": 308,
+    "calls": 321,
     "agent": {
-      "log_loss": 0.5111,
-      "brier": 0.176
+      "log_loss": 0.5128,
+      "brier": 0.1765
     },
     "keyword_rule": {
-      "log_loss": 0.5841,
-      "brier": 0.2022
+      "log_loss": 0.5906,
+      "brier": 0.2046
     }
   }
 }

@@ -2391,6 +2391,22 @@
   "neutral": false,
   "state": "CA"
  },
+ "401910115": {
+  "arena": "Rocket Arena",
+  "city": "Cleveland",
+  "country": "",
+  "home_team_id": "5",
+  "neutral": false,
+  "state": "OH"
+ },
+ "401910116": {
+  "arena": "Moda Center",
+  "city": "Portland",
+  "country": "",
+  "home_team_id": "22",
+  "neutral": false,
+  "state": "OR"
+ },
  "401937079": {
   "arena": "State Farm Arena",
   "city": "Atlanta",
