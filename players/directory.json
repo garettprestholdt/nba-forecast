@@ -117,7 +117,7 @@
    "name": "Norman Powell",
    "position": "G",
    "short": "N. Powell",
-   "status": "Out",
+   "status": "",
    "team_id": "4",
    "weight_lb": "215"
   },
@@ -216,7 +216,7 @@
    "name": "Fred VanVleet",
    "position": "G",
    "short": "F. VanVleet",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "10",
    "weight_lb": "197"
   },
@@ -392,7 +392,7 @@
    "name": "Luke Kornet",
    "position": "C",
    "short": "L. Kornet",
-   "status": "",
+   "status": "Out",
    "team_id": "24",
    "weight_lb": "270"
   },
@@ -513,7 +513,7 @@
    "name": "Gary Payton II",
    "position": "G",
    "short": "G. Payton II",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "9",
    "weight_lb": "195"
   },
@@ -828,7 +828,7 @@
   "3907497": {
    "dob": "1996-09-19",
    "height_in": "76",
-   "jersey": "",
+   "jersey": "5",
    "name": "Dejounte Murray",
    "position": "G",
    "short": "D. Murray",
@@ -942,7 +942,7 @@
    "name": "Jalen Brunson",
    "position": "G",
    "short": "J. Brunson",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "18",
    "weight_lb": "190"
   },
@@ -1008,7 +1008,7 @@
    "name": "Luka Doncic",
    "position": "G",
    "short": "L. Doncic",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "13",
    "weight_lb": "230"
   },
@@ -1074,7 +1074,7 @@
    "name": "Jayson Tatum",
    "position": "F",
    "short": "J. Tatum",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "2",
    "weight_lb": "224"
   },
@@ -1272,7 +1272,7 @@
    "name": "Payton Pritchard",
    "position": "G",
    "short": "P. Pritchard",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "2",
    "weight_lb": "211"
   },
@@ -1382,7 +1382,7 @@
    "name": "Isaiah Hartenstein",
    "position": "C",
    "short": "I. Hartenstein",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "25",
    "weight_lb": "250"
   },
@@ -1393,7 +1393,7 @@
    "name": "Paul George",
    "position": "F",
    "short": "P. George",
-   "status": "Out",
+   "status": "",
    "team_id": "2",
    "weight_lb": "221"
   },
@@ -1426,7 +1426,7 @@
    "name": "Gary Trent Jr.",
    "position": "G",
    "short": "G. Trent Jr.",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "15",
    "weight_lb": "204"
   },
@@ -1525,7 +1525,7 @@
    "name": "Jaren Jackson Jr.",
    "position": "F",
    "short": "J. Jackson Jr.",
-   "status": "Out",
+   "status": "",
    "team_id": "26",
    "weight_lb": "242"
   },
@@ -1613,7 +1613,7 @@
    "name": "P.J. Washington",
    "position": "F",
    "short": "P.J. Washington",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "6",
    "weight_lb": "230"
   },
@@ -1701,7 +1701,7 @@
    "name": "Collin Gillespie",
    "position": "G",
    "short": "C. Gillespie",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "21",
    "weight_lb": "195"
   },
@@ -1789,7 +1789,7 @@
    "name": "Mitchell Robinson",
    "position": "C",
    "short": "M. Robinson",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "2",
    "weight_lb": "240"
   },
@@ -1800,7 +1800,7 @@
    "name": "RJ Barrett",
    "position": "F",
    "short": "R. Barrett",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "28",
    "weight_lb": "214"
   },
@@ -1965,7 +1965,7 @@
    "name": "Tyrese Haliburton",
    "position": "G",
    "short": "T. Haliburton",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "11",
    "weight_lb": "185"
   },
@@ -1998,7 +1998,7 @@
    "name": "Luguentz Dort",
    "position": "G",
    "short": "L. Dort",
-   "status": "Out",
+   "status": "",
    "team_id": "1",
    "weight_lb": "220"
   },
@@ -2119,7 +2119,7 @@
    "name": "Neemias Queta",
    "position": "C",
    "short": "N. Queta",
-   "status": "Out",
+   "status": "",
    "team_id": "2",
    "weight_lb": "260"
   },
@@ -2152,7 +2152,7 @@
    "name": "Trey Murphy III",
    "position": "F",
    "short": "T. Murphy III",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "17",
    "weight_lb": "206"
   },
@@ -2350,7 +2350,7 @@
    "name": "Toumani Camara",
    "position": "F",
    "short": "T. Camara",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "22",
    "weight_lb": "230"
   },
@@ -2416,7 +2416,7 @@
    "name": "Miles McBride",
    "position": "G",
    "short": "M. McBride",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "18",
    "weight_lb": "195"
   },
@@ -2680,7 +2680,7 @@
    "name": "LaMelo Ball",
    "position": "G",
    "short": "L. Ball",
-   "status": "Out",
+   "status": "",
    "team_id": "16",
    "weight_lb": "180"
   },
@@ -2746,7 +2746,7 @@
    "name": "Jaime Jaquez Jr.",
    "position": "F",
    "short": "J. Jaquez Jr.",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "15",
    "weight_lb": "230"
   },
@@ -3296,7 +3296,7 @@
    "name": "Keegan Murray",
    "position": "F",
    "short": "K. Murray",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "23",
    "weight_lb": "225"
   },
@@ -3351,7 +3351,7 @@
    "name": "Pelle Larsson",
    "position": "G",
    "short": "P. Larsson",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "14",
    "weight_lb": "215"
   },
@@ -3527,7 +3527,7 @@
    "name": "Bronny James",
    "position": "G",
    "short": "B. James",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "13",
    "weight_lb": "210"
   },
@@ -3736,7 +3736,7 @@
    "name": "Moussa Cisse",
    "position": "C",
    "short": "M. Cisse",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "6",
    "weight_lb": "220"
   },
@@ -3802,7 +3802,7 @@
    "name": "Norchad Omier",
    "position": "C",
    "short": "N. Omier",
-   "status": "Out",
+   "status": "",
    "team_id": "5",
    "weight_lb": "248"
   },
@@ -3868,7 +3868,7 @@
    "name": "Grant Nelson",
    "position": "F",
    "short": "G. Nelson",
-   "status": "Out",
+   "status": "",
    "team_id": "17",
    "weight_lb": "230"
   },
@@ -4165,7 +4165,7 @@
    "name": "Dominick Barlow",
    "position": "F",
    "short": "D. Barlow",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "20",
    "weight_lb": "238"
   },
@@ -4198,7 +4198,7 @@
    "name": "Alperen Sengun",
    "position": "C",
    "short": "A. Sengun",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "10",
    "weight_lb": "243"
   },
@@ -4473,7 +4473,7 @@
    "name": "Dylan Harper",
    "position": "G",
    "short": "D. Harper",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "24",
    "weight_lb": "220"
   },
@@ -4539,7 +4539,7 @@
    "name": "Koa Peat",
    "position": "F",
    "short": "K. Peat",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "21",
    "weight_lb": "245"
   },
@@ -4550,7 +4550,7 @@
    "name": "Darryn Peterson",
    "position": "G",
    "short": "D. Peterson",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "26",
    "weight_lb": "199"
   },
@@ -4682,7 +4682,7 @@
    "name": "Collin Murray-Boyles",
    "position": "F",
    "short": "C. Murray-Boyles",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "28",
    "weight_lb": "245"
   },
@@ -5166,7 +5166,7 @@
    "name": "Yanic Konan Niederhauser",
    "position": "C",
    "short": "Y. Niederhauser",
-   "status": "Out",
+   "status": "",
    "team_id": "12",
    "weight_lb": "242"
   },
@@ -5375,7 +5375,7 @@
    "name": "Kyshawn George",
    "position": "F",
    "short": "K. George",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "27",
    "weight_lb": "200"
   },
@@ -5452,7 +5452,7 @@
    "name": "Khaman Maluach",
    "position": "C",
    "short": "K. Maluach",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "21",
    "weight_lb": "250"
   },
@@ -5540,7 +5540,7 @@
    "name": "Karim Lopez",
    "position": "F",
    "short": "K. Lopez",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "29",
    "weight_lb": "222"
   },
@@ -5683,7 +5683,7 @@
    "name": "Mohamed Diawara",
    "position": "F",
    "short": "M. Diawara",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "18",
    "weight_lb": "225"
   },
@@ -5804,7 +5804,7 @@
    "name": "Draymond Green",
    "position": "F",
    "short": "D. Green",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "9",
    "weight_lb": "230"
   },
@@ -5831,5 +5831,5 @@
    "weight_lb": "222"
   }
  },
- "updated_at": "2026-12-14T06:18:06+00:00"
+ "updated_at": "2026-12-15T12:34:34+00:00"
 }
