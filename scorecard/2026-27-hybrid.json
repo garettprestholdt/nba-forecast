@@ -1,35 +1,35 @@
 {
   "season": "2026-27",
   "model": "hybrid-realistic-v1",
-  "updated_at": "2026-12-15T12:34:13+00:00",
-  "games_predicted": 289,
-  "games_scored": 287,
+  "updated_at": "2026-12-16T07:39:58+00:00",
+  "games_predicted": 302,
+  "games_scored": 289,
   "hybrid": {
-    "log_loss": 0.61975,
-    "brier": 0.21519,
-    "accuracy": 0.65505
+    "log_loss": 0.61903,
+    "brier": 0.21484,
+    "accuracy": 0.65744
   },
   "elo": {
-    "log_loss": 0.63787,
-    "brier": 0.22348,
-    "accuracy": 0.66202
+    "log_loss": 0.63733,
+    "brier": 0.22327,
+    "accuracy": 0.6609
   },
   "head_to_head_with_market": {
-    "games": 287,
+    "games": 289,
     "hybrid": {
-      "log_loss": 0.61975,
-      "brier": 0.21519,
-      "accuracy": 0.65505
+      "log_loss": 0.61903,
+      "brier": 0.21484,
+      "accuracy": 0.65744
     },
     "elo": {
-      "log_loss": 0.63787,
-      "brier": 0.22348,
-      "accuracy": 0.66202
+      "log_loss": 0.63733,
+      "brier": 0.22327,
+      "accuracy": 0.6609
     },
     "market": {
-      "log_loss": 0.60261,
-      "brier": 0.20826,
-      "accuracy": 0.65854
+      "log_loss": 0.60221,
+      "brier": 0.20804,
+      "accuracy": 0.6609
     }
   },
   "promotion_check": {
@@ -37,18 +37,18 @@
       "2026-27"
     ],
     "rule": "docs/promotion-bar-hybrid.md",
-    "games": 287,
+    "games": 289,
     "status": "in progress",
     "regular_season_over": false,
-    "mean_difference": 0.01812,
+    "mean_difference": 0.0183,
     "ci95": [
-      0.00427,
-      0.03196
+      0.00446,
+      0.03214
     ],
     "coverage": 0.9897,
     "reliability": {
-      "hybrid": 0.00707,
-      "published": 0.01018
+      "hybrid": 0.00667,
+      "published": 0.00978
     },
     "conditions": {
       "better_on_average": true,
