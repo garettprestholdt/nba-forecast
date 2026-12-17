@@ -2631,6 +2631,38 @@
   "neutral": false,
   "state": "TX"
  },
+ "401910145": {
+  "arena": "Spectrum Center",
+  "city": "Charlotte",
+  "country": "",
+  "home_team_id": "30",
+  "neutral": false,
+  "state": "NC"
+ },
+ "401910146": {
+  "arena": "State Farm Arena",
+  "city": "Atlanta",
+  "country": "",
+  "home_team_id": "1",
+  "neutral": false,
+  "state": "GA"
+ },
+ "401910147": {
+  "arena": "American Airlines Center",
+  "city": "Dallas",
+  "country": "",
+  "home_team_id": "6",
+  "neutral": false,
+  "state": "TX"
+ },
+ "401910148": {
+  "arena": "Ball Arena",
+  "city": "Denver",
+  "country": "",
+  "home_team_id": "7",
+  "neutral": false,
+  "state": "CO"
+ },
  "401937079": {
   "arena": "State Farm Arena",
   "city": "Atlanta",

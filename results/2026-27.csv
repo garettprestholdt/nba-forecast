@@ -382,3 +382,16 @@ game_id,season,season_type,game_date,tipoff_utc,home_team_id,away_team_id,home_t
 401910114,2026-27,regular_season,2026-12-14,2026-12-15T03:00:00+00:00,13,3,Los Angeles Lakers,New Orleans Pelicans,111,103,False
 401910115,2026-27,regular_season,2026-12-15,2026-12-16T01:00:00+00:00,5,24,Cleveland Cavaliers,San Antonio Spurs,113,117,False
 401910116,2026-27,regular_season,2026-12-15,2026-12-16T04:00:00+00:00,22,7,Portland Trail Blazers,Denver Nuggets,111,120,False
+401910117,2026-27,regular_season,2026-12-16,2026-12-17T00:00:00+00:00,2,27,Boston Celtics,Washington Wizards,119,114,False
+401910118,2026-27,regular_season,2026-12-16,2026-12-17T00:00:00+00:00,30,12,Charlotte Hornets,LA Clippers,109,86,False
+401910119,2026-27,regular_season,2026-12-16,2026-12-17T00:00:00+00:00,8,21,Detroit Pistons,Phoenix Suns,108,120,False
+401910120,2026-27,regular_season,2026-12-16,2026-12-17T00:00:00+00:00,11,9,Indiana Pacers,Golden State Warriors,129,106,False
+401910121,2026-27,regular_season,2026-12-16,2026-12-17T00:00:00+00:00,19,5,Orlando Magic,Cleveland Cavaliers,112,130,False
+401910122,2026-27,regular_season,2026-12-16,2026-12-17T00:30:00+00:00,17,6,Brooklyn Nets,Dallas Mavericks,118,124,False
+401910123,2026-27,regular_season,2026-12-16,2026-12-17T00:30:00+00:00,28,24,Toronto Raptors,San Antonio Spurs,93,106,False
+401910124,2026-27,regular_season,2026-12-16,2026-12-17T01:00:00+00:00,4,26,Chicago Bulls,Utah Jazz,131,96,False
+401910125,2026-27,regular_season,2026-12-16,2026-12-17T01:00:00+00:00,29,14,Memphis Grizzlies,Miami Heat,113,106,False
+401910126,2026-27,regular_season,2026-12-16,2026-12-17T01:00:00+00:00,3,18,New Orleans Pelicans,New York Knicks,113,114,False
+401910127,2026-27,regular_season,2026-12-16,2026-12-17T01:00:00+00:00,25,23,Oklahoma City Thunder,Sacramento Kings,113,102,False
+401910128,2026-27,regular_season,2026-12-16,2026-12-17T01:30:00+00:00,10,15,Houston Rockets,Milwaukee Bucks,122,111,False
+401910129,2026-27,regular_season,2026-12-16,2026-12-17T02:47:00+00:00,16,13,Minnesota Timberwolves,Los Angeles Lakers,118,121,False

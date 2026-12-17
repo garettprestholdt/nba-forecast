@@ -51,7 +51,7 @@
    "name": "T.J. McConnell",
    "position": "G",
    "short": "T.J. McConnell",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "11",
    "weight_lb": "190"
   },
@@ -201,12 +201,12 @@
   "2991139": {
    "dob": "1994-03-18",
    "height_in": "75",
-   "jersey": "8",
+   "jersey": "",
    "name": "Kris Dunn",
    "position": "G",
    "short": "K. Dunn",
-   "status": "",
-   "team_id": "12",
+   "status": "Out",
+   "team_id": "7",
    "weight_lb": "205"
   },
   "2991230": {
@@ -227,7 +227,7 @@
    "name": "Steven Adams",
    "position": "C",
    "short": "S. Adams",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "10",
    "weight_lb": "265"
   },
@@ -238,7 +238,7 @@
    "name": "Alex Caruso",
    "position": "G",
    "short": "A. Caruso",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "25",
    "weight_lb": "186"
   },
@@ -348,8 +348,8 @@
    "name": "Aaron Gordon",
    "position": "F",
    "short": "A. Gordon",
-   "status": "",
-   "team_id": "7",
+   "status": "Day-To-Day",
+   "team_id": "12",
    "weight_lb": "235"
   },
   "3064440": {
@@ -392,7 +392,7 @@
    "name": "Luke Kornet",
    "position": "C",
    "short": "L. Kornet",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "24",
    "weight_lb": "270"
   },
@@ -524,7 +524,7 @@
    "name": "Kyle Kuzma",
    "position": "F",
    "short": "K. Kuzma",
-   "status": "Day-To-Day",
+   "status": "Out",
    "team_id": "15",
    "weight_lb": "221"
   },
@@ -982,12 +982,12 @@
   "3936099": {
    "dob": "1997-02-15",
    "height_in": "78",
-   "jersey": "5",
+   "jersey": "",
    "name": "Derrick Jones Jr.",
    "position": "F",
    "short": "D. Jones Jr.",
-   "status": "",
-   "team_id": "12",
+   "status": "Out",
+   "team_id": "7",
    "weight_lb": "210"
   },
   "3936299": {
@@ -1008,7 +1008,7 @@
    "name": "Luka Doncic",
    "position": "G",
    "short": "L. Doncic",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "13",
    "weight_lb": "230"
   },
@@ -1019,7 +1019,7 @@
    "name": "Stephen Curry",
    "position": "G",
    "short": "S. Curry",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "9",
    "weight_lb": "185"
   },
@@ -1272,7 +1272,7 @@
    "name": "Payton Pritchard",
    "position": "G",
    "short": "P. Pritchard",
-   "status": "Day-To-Day",
+   "status": "Out",
    "team_id": "2",
    "weight_lb": "211"
   },
@@ -1316,7 +1316,7 @@
    "name": "De'Anthony Melton",
    "position": "G",
    "short": "D. Melton",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "9",
    "weight_lb": "200"
   },
@@ -1334,12 +1334,12 @@
   "4066648": {
    "dob": "1998-02-08",
    "height_in": "80",
-   "jersey": "28",
+   "jersey": "",
    "name": "Rui Hachimura",
    "position": "F",
    "short": "R. Hachimura",
-   "status": "",
-   "team_id": "12",
+   "status": "Out",
+   "team_id": "7",
    "weight_lb": "230"
   },
   "4066650": {
@@ -1393,7 +1393,7 @@
    "name": "Paul George",
    "position": "F",
    "short": "P. George",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "2",
    "weight_lb": "221"
   },
@@ -1613,7 +1613,7 @@
    "name": "P.J. Washington",
    "position": "F",
    "short": "P.J. Washington",
-   "status": "Day-To-Day",
+   "status": "Out",
    "team_id": "6",
    "weight_lb": "230"
   },
@@ -1701,7 +1701,7 @@
    "name": "Collin Gillespie",
    "position": "G",
    "short": "C. Gillespie",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "21",
    "weight_lb": "195"
   },
@@ -1866,7 +1866,7 @@
    "name": "Isaiah Joe",
    "position": "G",
    "short": "I. Joe",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "8",
    "weight_lb": "165"
   },
@@ -1965,7 +1965,7 @@
    "name": "Tyrese Haliburton",
    "position": "G",
    "short": "T. Haliburton",
-   "status": "Day-To-Day",
+   "status": "Out",
    "team_id": "11",
    "weight_lb": "185"
   },
@@ -2229,7 +2229,7 @@
    "name": "Kevin McCullar Jr.",
    "position": "G",
    "short": "K. McCullar Jr.",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "28",
    "weight_lb": "210"
   },
@@ -2317,8 +2317,8 @@
    "name": "Zeke Nnaji",
    "position": "F",
    "short": "Z. Nnaji",
-   "status": "",
-   "team_id": "7",
+   "status": "Day-To-Day",
+   "team_id": "12",
    "weight_lb": "240"
   },
   "4431695": {
@@ -2427,7 +2427,7 @@
    "name": "Jamison Battle",
    "position": "F",
    "short": "J. Battle",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "28",
    "weight_lb": "220"
   },
@@ -2548,7 +2548,7 @@
    "name": "Day'Ron Sharpe",
    "position": "C",
    "short": "D. Sharpe",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "17",
    "weight_lb": "265"
   },
@@ -2570,7 +2570,7 @@
    "name": "Jaylen Clark",
    "position": "G",
    "short": "J. Clark",
-   "status": "Out",
+   "status": "",
    "team_id": "16",
    "weight_lb": "205"
   },
@@ -2581,7 +2581,7 @@
    "name": "Jabari Walker",
    "position": "F",
    "short": "J. Walker",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "20",
    "weight_lb": "240"
   },
@@ -2735,7 +2735,7 @@
    "name": "Terrence Shannon Jr.",
    "position": "G",
    "short": "T. Shannon Jr.",
-   "status": "Day-To-Day",
+   "status": "Out",
    "team_id": "16",
    "weight_lb": "215"
   },
@@ -2746,7 +2746,7 @@
    "name": "Jaime Jaquez Jr.",
    "position": "F",
    "short": "J. Jaquez Jr.",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "15",
    "weight_lb": "230"
   },
@@ -2790,7 +2790,7 @@
    "name": "Scottie Barnes",
    "position": "F",
    "short": "S. Barnes",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "28",
    "weight_lb": "237"
   },
@@ -2977,7 +2977,7 @@
    "name": "Jalen Duren",
    "position": "C",
    "short": "J. Duren",
-   "status": "Out",
+   "status": "",
    "team_id": "8",
    "weight_lb": "250"
   },
@@ -3131,7 +3131,7 @@
    "name": "Bones Hyland",
    "position": "G",
    "short": "B. Hyland",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "16",
    "weight_lb": "169"
   },
@@ -3197,7 +3197,7 @@
    "name": "Quinten Post",
    "position": "C",
    "short": "Q. Post",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "29",
    "weight_lb": "238"
   },
@@ -3296,7 +3296,7 @@
    "name": "Keegan Murray",
    "position": "F",
    "short": "K. Murray",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "23",
    "weight_lb": "225"
   },
@@ -3527,7 +3527,7 @@
    "name": "Bronny James",
    "position": "G",
    "short": "B. James",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "13",
    "weight_lb": "210"
   },
@@ -4198,7 +4198,7 @@
    "name": "Alperen Sengun",
    "position": "C",
    "short": "A. Sengun",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "10",
    "weight_lb": "243"
   },
@@ -4220,7 +4220,7 @@
    "name": "Labaron Philon Jr.",
    "position": "G",
    "short": "L. Philon Jr.",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "20",
    "weight_lb": "179"
   },
@@ -4407,7 +4407,7 @@
    "name": "Nikola Jovic",
    "position": "F",
    "short": "N. Jovic",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "14",
    "weight_lb": "240"
   },
@@ -4473,7 +4473,7 @@
    "name": "Dylan Harper",
    "position": "G",
    "short": "D. Harper",
-   "status": "Out",
+   "status": "",
    "team_id": "24",
    "weight_lb": "220"
   },
@@ -4539,7 +4539,7 @@
    "name": "Koa Peat",
    "position": "F",
    "short": "K. Peat",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "21",
    "weight_lb": "245"
   },
@@ -4561,7 +4561,7 @@
    "name": "Leonard Miller",
    "position": "F",
    "short": "L. Miller",
-   "status": "Out",
+   "status": "",
    "team_id": "4",
    "weight_lb": "220"
   },
@@ -4682,7 +4682,7 @@
    "name": "Collin Murray-Boyles",
    "position": "F",
    "short": "C. Murray-Boyles",
-   "status": "Day-To-Day",
+   "status": "Out",
    "team_id": "28",
    "weight_lb": "245"
   },
@@ -4891,7 +4891,7 @@
    "name": "Jett Howard",
    "position": "G",
    "short": "J. Howard",
-   "status": "Day-To-Day",
+   "status": "Out",
    "team_id": "6",
    "weight_lb": "215"
   },
@@ -4990,7 +4990,7 @@
    "name": "Tobi Lawal",
    "position": "F",
    "short": "T. Lawal",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "6",
    "weight_lb": "215"
   },
@@ -5188,7 +5188,7 @@
    "name": "Cameron Carr",
    "position": "G",
    "short": "C. Carr",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "13",
    "weight_lb": "184"
   },
@@ -5342,7 +5342,7 @@
    "name": "Alex Sarr",
    "position": "C",
    "short": "A. Sarr",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "27",
    "weight_lb": "205"
   },
@@ -5364,7 +5364,7 @@
    "name": "AJ Johnson",
    "position": "G",
    "short": "A. Johnson",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "3",
    "weight_lb": "160"
   },
@@ -5595,7 +5595,7 @@
    "name": "Noa Essengue",
    "position": "F",
    "short": "N. Essengue",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "4",
    "weight_lb": "206"
   },
@@ -5661,7 +5661,7 @@
    "name": "Joan Beringer",
    "position": "F",
    "short": "J. Beringer",
-   "status": "Day-To-Day",
+   "status": "Out",
    "team_id": "16",
    "weight_lb": "230"
   },
@@ -5683,7 +5683,7 @@
    "name": "Mohamed Diawara",
    "position": "F",
    "short": "M. Diawara",
-   "status": "Out",
+   "status": "Day-To-Day",
    "team_id": "18",
    "weight_lb": "225"
   },
@@ -5705,7 +5705,7 @@
    "name": "Tobias Harris",
    "position": "F",
    "short": "T. Harris",
-   "status": "",
+   "status": "Day-To-Day",
    "team_id": "24",
    "weight_lb": "230"
   },
@@ -5716,7 +5716,7 @@
    "name": "Kyrie Irving",
    "position": "G",
    "short": "K. Irving",
-   "status": "Day-To-Day",
+   "status": "Out",
    "team_id": "6",
    "weight_lb": "195"
   },
@@ -5804,7 +5804,7 @@
    "name": "Draymond Green",
    "position": "F",
    "short": "D. Green",
-   "status": "Day-To-Day",
+   "status": "",
    "team_id": "9",
    "weight_lb": "230"
   },
@@ -5831,5 +5831,5 @@
    "weight_lb": "222"
   }
  },
- "updated_at": "2026-12-16T07:40:08+00:00"
+ "updated_at": "2026-12-17T20:27:37+00:00"
 }
