@@ -398,3 +398,15 @@ game_id,season,season_type,game_date,tipoff_utc,home_team_id,away_team_id,home_t
 401910130,2026-27,regular_season,2026-12-17,2026-12-18T00:00:00+00:00,11,22,Indiana Pacers,Portland Trail Blazers,100,108,False
 401910131,2026-27,regular_season,2026-12-17,2026-12-18T00:00:00+00:00,20,6,Philadelphia 76ers,Dallas Mavericks,111,108,False
 401910132,2026-27,regular_season,2026-12-17,2026-12-18T02:00:00+00:00,7,1,Denver Nuggets,Atlanta Hawks,115,122,False
+401910133,2026-27,regular_season,2026-12-18,2026-12-19T00:00:00+00:00,30,25,Charlotte Hornets,Oklahoma City Thunder,121,109,False
+401910135,2026-27,regular_season,2026-12-18,2026-12-19T00:00:00+00:00,27,18,Washington Wizards,New York Knicks,108,105,False
+401910139,2026-27,regular_season,2026-12-18,2026-12-19T00:00:00+00:00,28,9,Toronto Raptors,Golden State Warriors,115,112,False
+401910136,2026-27,regular_season,2026-12-18,2026-12-19T00:30:00+00:00,2,26,Boston Celtics,Utah Jazz,144,129,False
+401910137,2026-27,regular_season,2026-12-18,2026-12-19T00:30:00+00:00,17,19,Brooklyn Nets,Orlando Magic,97,101,False
+401910138,2026-27,regular_season,2026-12-18,2026-12-19T00:30:00+00:00,8,5,Detroit Pistons,Cleveland Cavaliers,118,109,False
+401910134,2026-27,regular_season,2026-12-18,2026-12-19T01:00:00+00:00,14,12,Miami Heat,LA Clippers,117,106,False
+401910140,2026-27,regular_season,2026-12-18,2026-12-19T01:00:00+00:00,29,10,Memphis Grizzlies,Houston Rockets,104,131,False
+401910141,2026-27,regular_season,2026-12-18,2026-12-19T01:00:00+00:00,15,21,Milwaukee Bucks,Phoenix Suns,113,119,False
+401910142,2026-27,regular_season,2026-12-18,2026-12-19T01:00:00+00:00,16,13,Minnesota Timberwolves,Los Angeles Lakers,116,131,False
+401910143,2026-27,regular_season,2026-12-18,2026-12-19T01:00:00+00:00,3,23,New Orleans Pelicans,Sacramento Kings,112,123,False
+401910144,2026-27,regular_season,2026-12-18,2026-12-19T01:00:00+00:00,24,4,San Antonio Spurs,Chicago Bulls,107,111,False
