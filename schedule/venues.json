@@ -2823,6 +2823,30 @@
   "neutral": false,
   "state": "CA"
  },
+ "401910169": {
+  "arena": "Capital One Arena",
+  "city": "Washington",
+  "country": "",
+  "home_team_id": "27",
+  "neutral": false,
+  "state": "DC"
+ },
+ "401910170": {
+  "arena": "Paycom Center",
+  "city": "Oklahoma City",
+  "country": "",
+  "home_team_id": "25",
+  "neutral": false,
+  "state": "OK"
+ },
+ "401910171": {
+  "arena": "Chase Center",
+  "city": "San Francisco",
+  "country": "",
+  "home_team_id": "9",
+  "neutral": false,
+  "state": "CA"
+ },
  "401937079": {
   "arena": "State Farm Arena",
   "city": "Atlanta",
