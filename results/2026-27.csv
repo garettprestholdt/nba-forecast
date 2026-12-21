@@ -414,3 +414,13 @@ game_id,season,season_type,game_date,tipoff_utc,home_team_id,away_team_id,home_t
 401910146,2026-27,regular_season,2026-12-19,2026-12-20T00:00:00+00:00,1,19,Atlanta Hawks,Orlando Magic,99,91,False
 401910147,2026-27,regular_season,2026-12-19,2026-12-20T01:00:00+00:00,6,4,Dallas Mavericks,Chicago Bulls,128,107,False
 401910148,2026-27,regular_season,2026-12-19,2026-12-20T02:00:00+00:00,7,13,Denver Nuggets,Los Angeles Lakers,106,114,False
+401910149,2026-27,regular_season,2026-12-20,2026-12-20T20:00:00+00:00,17,27,Brooklyn Nets,Washington Wizards,105,102,False
+401910150,2026-27,regular_season,2026-12-20,2026-12-20T20:30:00+00:00,28,10,Toronto Raptors,Houston Rockets,108,106,False
+401910151,2026-27,regular_season,2026-12-20,2026-12-20T21:00:00+00:00,29,21,Memphis Grizzlies,Phoenix Suns,96,105,False
+401910152,2026-27,regular_season,2026-12-20,2026-12-20T23:00:00+00:00,5,26,Cleveland Cavaliers,Utah Jazz,119,115,False
+401910153,2026-27,regular_season,2026-12-20,2026-12-20T23:00:00+00:00,14,23,Miami Heat,Sacramento Kings,119,107,False
+401910154,2026-27,regular_season,2026-12-20,2026-12-21T00:00:00+00:00,1,25,Atlanta Hawks,Oklahoma City Thunder,110,120,False
+401910155,2026-27,regular_season,2026-12-20,2026-12-21T00:00:00+00:00,3,24,New Orleans Pelicans,San Antonio Spurs,96,109,False
+401910156,2026-27,regular_season,2026-12-20,2026-12-21T01:00:00+00:00,2,8,Boston Celtics,Detroit Pistons,118,115,False
+401910157,2026-27,regular_season,2026-12-20,2026-12-21T01:00:00+00:00,15,9,Milwaukee Bucks,Golden State Warriors,101,116,False
+401910158,2026-27,regular_season,2026-12-20,2026-12-21T03:00:00+00:00,12,11,LA Clippers,Indiana Pacers,124,132,False
