@@ -1,4 +1,44 @@
 {
+ "401909097": {
+  "arena": "Madison Square Garden",
+  "city": "New York",
+  "country": "",
+  "home_team_id": "18",
+  "neutral": false,
+  "state": "NY"
+ },
+ "401909098": {
+  "arena": "TD Garden",
+  "city": "Boston",
+  "country": "",
+  "home_team_id": "2",
+  "neutral": false,
+  "state": "MA"
+ },
+ "401909099": {
+  "arena": "crypto.com Arena",
+  "city": "Los Angeles",
+  "country": "",
+  "home_team_id": "13",
+  "neutral": false,
+  "state": "CA"
+ },
+ "401909100": {
+  "arena": "Target Center",
+  "city": "Minneapolis",
+  "country": "",
+  "home_team_id": "16",
+  "neutral": false,
+  "state": "MN"
+ },
+ "401909101": {
+  "arena": "Chase Center",
+  "city": "San Francisco",
+  "country": "",
+  "home_team_id": "9",
+  "neutral": false,
+  "state": "CA"
+ },
  "401909277": {
   "arena": "Capital One Arena",
   "city": "Washington",
