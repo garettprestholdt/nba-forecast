@@ -1,35 +1,35 @@
 {
   "season": "2026-27",
   "model": "hybrid-lineup-v2",
-  "updated_at": "2026-12-23T21:13:44+00:00",
+  "updated_at": "2026-12-24T21:15:20+00:00",
   "games_predicted": 358,
-  "games_scored": 343,
+  "games_scored": 358,
   "hybrid": {
-    "log_loss": 0.6105,
-    "brier": 0.21137,
-    "accuracy": 0.66181
+    "log_loss": 0.61252,
+    "brier": 0.21233,
+    "accuracy": 0.65922
   },
   "elo": {
-    "log_loss": 0.63303,
-    "brier": 0.22152,
-    "accuracy": 0.65889
+    "log_loss": 0.63571,
+    "brier": 0.22272,
+    "accuracy": 0.65363
   },
   "head_to_head_with_market": {
-    "games": 343,
+    "games": 358,
     "hybrid": {
-      "log_loss": 0.6105,
-      "brier": 0.21137,
-      "accuracy": 0.66181
+      "log_loss": 0.61252,
+      "brier": 0.21233,
+      "accuracy": 0.65922
     },
     "elo": {
-      "log_loss": 0.63303,
-      "brier": 0.22152,
-      "accuracy": 0.65889
+      "log_loss": 0.63571,
+      "brier": 0.22272,
+      "accuracy": 0.65363
     },
     "market": {
-      "log_loss": 0.60571,
-      "brier": 0.2097,
-      "accuracy": 0.66472
+      "log_loss": 0.60646,
+      "brier": 0.21011,
+      "accuracy": 0.66201
     }
   },
   "promotion_check": {
@@ -37,18 +37,18 @@
       "2026-27"
     ],
     "rule": "docs/promotion-bar-hybrid-v2.md",
-    "games": 343,
+    "games": 358,
     "status": "in progress",
     "regular_season_over": false,
-    "mean_difference": 0.02253,
+    "mean_difference": 0.02319,
     "ci95": [
-      0.00333,
-      0.04174
+      0.00447,
+      0.04192
     ],
     "coverage": 1.0,
     "reliability": {
-      "hybrid": 0.00415,
-      "published": 0.00662
+      "hybrid": 0.0055,
+      "published": 0.00711
     },
     "conditions": {
       "better_on_average": true,
