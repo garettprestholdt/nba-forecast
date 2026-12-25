@@ -1,8 +1,8 @@
 {
   "season": "2026-27",
   "model": "hybrid-realistic-v1",
-  "updated_at": "2026-12-24T21:13:55+00:00",
-  "games_predicted": 359,
+  "updated_at": "2026-12-25T21:14:39+00:00",
+  "games_predicted": 362,
   "games_scored": 359,
   "hybrid": {
     "log_loss": 0.62112,
