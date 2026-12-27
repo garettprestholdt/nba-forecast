@@ -457,3 +457,11 @@ game_id,season,season_type,game_date,tipoff_utc,home_team_id,away_team_id,home_t
 401909099,2026-27,regular_season,2026-12-25,2026-12-25T22:00:00+00:00,13,20,Los Angeles Lakers,Philadelphia 76ers,104,126,False
 401909100,2026-27,regular_season,2026-12-25,2026-12-26T01:00:00+00:00,16,25,Minnesota Timberwolves,Oklahoma City Thunder,107,114,False
 401909101,2026-27,regular_season,2026-12-25,2026-12-26T03:30:00+00:00,9,7,Golden State Warriors,Denver Nuggets,108,116,False
+401910187,2026-27,regular_season,2026-12-26,2026-12-26T18:00:00+00:00,27,22,Washington Wizards,Portland Trail Blazers,123,113,False
+401910188,2026-27,regular_season,2026-12-26,2026-12-26T20:30:00+00:00,1,30,Atlanta Hawks,Charlotte Hornets,107,111,False
+401910189,2026-27,regular_season,2026-12-26,2026-12-26T22:00:00+00:00,26,11,Utah Jazz,Indiana Pacers,114,118,False
+401910190,2026-27,regular_season,2026-12-26,2026-12-26T23:00:00+00:00,17,3,Brooklyn Nets,New Orleans Pelicans,113,110,False
+401910191,2026-27,regular_season,2026-12-26,2026-12-27T00:00:00+00:00,19,28,Orlando Magic,Toronto Raptors,94,84,False
+401910192,2026-27,regular_season,2026-12-26,2026-12-27T01:00:00+00:00,4,8,Chicago Bulls,Detroit Pistons,106,115,False
+401910193,2026-27,regular_season,2026-12-26,2026-12-27T01:00:00+00:00,6,21,Dallas Mavericks,Phoenix Suns,117,109,False
+401910194,2026-27,regular_season,2026-12-26,2026-12-27T03:30:00+00:00,12,29,LA Clippers,Memphis Grizzlies,100,122,False
